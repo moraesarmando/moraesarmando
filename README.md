@@ -4,6 +4,10 @@ Software Developer · SRE · DevOps · Infrastructure
 
 I’m a software developer with a strong background in infrastructure, automation, and software engineering. My current focus is on SRE, DevOps, Cloud Native, and Platform Engineering, building reliable, scalable, and automated environments.
 
+## Projects
+
+- [NutriCalc](https://moraesarmando.github.io/nutricalc/): static nutrition calculator (HTML, CSS and JavaScript) that estimates weight, height and body fat percentage from simple measurements. Interface in Portuguese.
+
 | ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=MoraesArmando&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MoraesArmando&hide=Html&theme=nord_dark) | ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MoraesArmando&theme=nord_dark) |
 | :-: | :-: | :-: |
 
